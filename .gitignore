@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# Generated vector index
+backend/faiss_index/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
