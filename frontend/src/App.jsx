@@ -27,8 +27,7 @@ function App() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/ask", {
-        method: "POST",
+     const response = await fetch("https://may-asin-anyone-concerns.trycloudflare.com/ask", {
         headers: {
           "Content-Type": "application/json",
         },
